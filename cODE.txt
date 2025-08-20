@@ -1,0 +1,244 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include<unistd.h>
+#include<time.h>
+
+int main()
+{
+    
+    srand(time(NULL));
+
+    printf("Grow a garden, press 1 to play\n");
+    int entergame;
+    
+    // Declaring and initializing all the missing variables
+    int timerac;
+    int timercar;
+    int action;
+    char witch;
+    char where;
+    char Carr1[5] = "|CA|";
+    char Straw1[5] = "|SA|";
+    int shop1;
+    int shop2;
+    int shop3;
+    int plants = 2;
+    char A1[5] = "|A1|";
+    char A2[5] = "|A2|";
+    char A3[5] = "|A3|";
+    char A4[5] = "|A4|";
+    char A5[5] = "|A5|";
+    char A6[5] = "|A6|";
+    char B1[5] = "|B1|";
+    char B2[5] = "|B2|";
+    char B3[5] = "|B3|";
+    char B4[5] = "|B4|";
+    char B5[5] = "|B5|";
+    char B6[5] = "|B6|";
+    char C1[5] = "|C1|";
+    char C2[5] = "|C2|";
+    char C3[5] = "|C3|";
+    char C4[5] = "|C4|";
+    char C5[5] = "|C5|";
+    char C6[5] = "|C6|";
+    char D1[5] = "|D1|";
+    char D2[5] = "|D2|";
+    char D3[5] = "|D3|";
+    char D4[5] = "|D4|";
+    char D5[5] = "|D5|";
+    char D6[5] = "|D6|";
+    char E1[5] = "|E1|";
+    char E2[5] = "|E2|";
+    char E3[5] = "|E3|";
+    char E4[5] = "|E4|";
+    char E5[5] = "|E5|";
+    char E6[5] = "|E6|";
+    char F1[5] = "|F1|";
+    char F2[5] = "|F2|";
+    char F3[5] = "|F3|";
+    char F4[5] = "|F4|";
+    char F5[5] = "|F5|";
+    char F6[5] = "|F6|";
+    char G1[5] = "|G1|";
+    char G2[5] = "|G2|";
+    char G3[5] = "|G3|";
+    char G4[5] = "|G4|";
+    char G5[5] = "|G5|";
+    char G6[5] = "|G6|";
+    char H1[5] = "|H1|";
+    char H2[5] = "|H2|";
+    char H3[5] = "|H3|";
+    char H4[5] = "|H4|";
+    char H5[5] = "|H5|";
+    char H6[5] = "|H6|";
+    char I1[5] = "|I1|";
+    char I2[5] = "|I2|";
+    char I3[5] = "|I3|";
+    char I4[5] = "|I4|";
+    char I5[5] = "|I5|";
+    char I6[5] = "|I6|";
+    char J1[5] = "|J1|";
+    char J2[5] = "|J2|";
+    char J3[5] = "|J3|";
+    char J4[5] = "|J4|";
+    char J5[5] = "|J5|";
+    char J6[5] = "|J6|";
+    
+    scanf("%i", &entergame);
+        printf("________________________\n");
+        printf("%s", A1);
+        printf("%s", A2);
+        printf("%s", A3);
+        printf("%s", A4);
+        printf("%s", A5);
+        printf("%s\n", A6);
+        printf("%s", C1);
+        printf("%s", C2);
+        printf("%s", C3);
+        printf("%s", C4);
+        printf("%s", C5);
+        printf("%s\n", C6);
+        printf("%s", E1);
+        printf("%s", E2);
+        printf("%s", E3);
+        printf("%s", E4);
+        printf("%s", E5);
+        printf("%s\n", E6);
+        printf("%s", G1);
+        printf("%s", G2);
+        printf("%s", G3);
+        printf("%s", G4);
+        printf("%s", G5);
+        printf("%s\n", G6);
+        printf("%s", I1);
+        printf("%s", I2);
+        printf("%s", I3);
+        printf("%s", I4);
+        printf("%s", I5);
+        printf("%s\n", I6);
+        printf("%s", B1);
+        printf("%s", B2);
+        printf("%s", B3);
+        printf("%s", B4);
+        printf("%s", B5);
+        printf("%s\n", B6);
+        printf("%s", D1);
+        printf("%s", D2);
+        printf("%s", D3);
+        printf("%s", D4);
+        printf("%s", D5);
+        printf("%s\n", D6);
+        printf("%s", F1);
+        printf("%s", F2);
+        printf("%s", F3);
+        printf("%s", F4);
+        printf("%s", F5);
+        printf("%s\n", F6);
+        printf("%s", H1);
+        printf("%s", H2);
+        printf("%s", H3);
+        printf("%s", H4);
+        printf("%s", H5);
+        printf("%s\n", H6);
+        printf("%s", J1);
+        printf("%s", J2);
+        printf("%s", J3);
+        printf("%s", J4);
+        printf("%s", J5);
+        printf("%s\n", J6);
+scanf("%i", &action);
+switch(action){
+case 1:shop1 = rand()%plants;
+            shop2 = rand()%plants;
+            shop3 = rand()%plants;
+            printf("stock %i", shop1);
+printf("%i", shop2);
+printf("%i", shop3);
+scanf("%i", &action);
+break;
+case 2:         printf("________________________\n");
+        printf("%s", A1);
+        printf("%s", A2);
+        printf("%s", A3);
+        printf("%s", A4);
+        printf("%s", A5);
+        printf("%s\n", A6);
+        printf("%s", C1);
+        printf("%s", C2);
+        printf("%s", C3);
+        printf("%s", C4);
+        printf("%s", C5);
+        printf("%s\n", C6);
+        printf("%s", E1);
+        printf("%s", E2);
+        printf("%s", E3);
+        printf("%s", E4);
+        printf("%s", E5);
+        printf("%s\n", E6);
+        printf("%s", G1);
+        printf("%s", G2);
+        printf("%s", G3);
+        printf("%s", G4);
+        printf("%s", G5);
+        printf("%s\n", G6);
+        printf("%s", I1);
+        printf("%s", I2);
+        printf("%s", I3);
+        printf("%s", I4);
+        printf("%s", I5);
+        printf("%s\n", I6);
+        printf("%s", B1);
+        printf("%s", B2);
+        printf("%s", B3);
+        printf("%s", B4);
+        printf("%s", B5);
+        printf("%s\n", B6);
+        printf("%s", D1);
+        printf("%s", D2);
+        printf("%s", D3);
+        printf("%s", D4);
+        printf("%s", D5);
+        printf("%s\n", D6);
+        printf("%s", F1);
+        printf("%s", F2);
+        printf("%s", F3);
+        printf("%s", F4);
+        printf("%s", F5);
+        printf("%s\n", F6);
+        printf("%s", H1);
+        printf("%s", H2);
+        printf("%s", H3);
+        printf("%s", H4);
+        printf("%s", H5);
+        printf("%s\n", H6);
+        printf("%s", J1);
+        printf("%s", J2);
+        printf("%s", J3);
+        printf("%s", J4);
+        printf("%s", J5);
+        printf("%s\n", J6);
+        scanf("%i", &action);
+        break;
+        case 3:
+        scanf("%s", &witch);
+        switch(witch) case 1: scanf("%s", &where);
+
+        break;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+    }
+    
+    return 0;
+}
